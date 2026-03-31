@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For You</title>
+<style>
+body {
+    background: black;
+    color: white;
+    text-align: center;
+    font-family: monospace;
+    padding-top: 100px;
+}
+#msg { display: none; }
+</style>
+</head>
+<body>
+
+<h2>Enter Password</h2>
+
+<input type="password" id="pass">
+<button onclick="check()">Unlock</button>
+
+<div id="msg">
+    <p>
+    Hai ain kau tahu an aku sejak dulu xpandai sangat buat paragaraph ni
+      so ni  aku nak cakap walaupun agak cringe sikit tapi lantakla
+      yep memang aku xmove on xpernah move on bagi aku kau last do aku rindu kau sumpah
+      hari hari aku rasa sunyi gila tak pernah aku sesayang ni kat orang
+      hari aku dapat tengok status kau 3minggu lepas kalau tak silap
+      aku happy nak gile masatu pasal semalam kat status aku aku saje nak tgk kot kot kaun block balik 
+      sebab lama tak tengok status and kau reply fuh aku macam monyet senyum sorang2 dalam hostel semalam hehe
+      aku xtau la kot ko dah ade bf sekarang tapi kalau ada peluang can we try again?<br><br>
+    aku masih rindu kau.
+    </p>
+</div>
+
+<script>
+function check(){
+    if(document.getElementById("pass").value === "151022"){
+        document.getElementById("msg").style.display="block";
+    } else {
+        alert("password salah werk");
+    }
+}
+</script>
+
+</body>
+</html>
